@@ -1,13 +1,13 @@
 {
   "name": "Defi",
   "symbol": "DFI",
-  "description": "My first memecoin on Solana Devnet",
-  "image": "https://i.postimg.cc/4yJr6FQq/logo.jpg",
+  "description": "DFI memecoin on Solana Devnet",
+  "image": "https://raw.githubusercontent.com/sexygirl2020/my-token-metadata/main/logo.png",
   "attributes": [],
   "properties": {
     "files": [
       {
-        "uri": "https://i.postimg.cc/4yJr6FQq/logo.jpg",
+        "uri": "https://raw.githubusercontent.com/sexygirl2020/my-token-metadata/main/logo.png",
         "type": "image/png"
       }
     ],
