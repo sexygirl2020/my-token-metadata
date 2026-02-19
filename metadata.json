@@ -1,0 +1,16 @@
+{
+  "name": "Defi",
+  "symbol": "DFI",
+  "description": "My first memecoin on Solana Devnet",
+  "image": "https://i.postimg.cc/4yJr6FQq/logo.jpg",
+  "attributes": [],
+  "properties": {
+    "files": [
+      {
+        "uri": "https://i.postimg.cc/4yJr6FQq/logo.jpg",
+        "type": "image/png"
+      }
+    ],
+    "category": "image"
+  }
+}
